@@ -151,8 +151,6 @@ pre code {
 
 .section {
   padding: 3rem 1.5rem;
-  content-visibility: auto;
-  contain-intrinsic-size: auto 700px;
 }
 
 .container {
@@ -427,7 +425,8 @@ pre code {
 .publication-video {
   position: relative;
   width: 100%;
-  aspect-ratio: 16 / 9;
+  height: 0;
+  padding-bottom: 56.25%;
   overflow: hidden;
   border-radius: 10px;
   background-color: #000;
@@ -505,7 +504,8 @@ pre code {
 .video-container-square {
   position: relative;
   width: 100%;
-  aspect-ratio: 1 / 1;
+  height: 0;
+  padding-bottom: 100%;
   overflow: hidden;
   border-radius: 10px;
   background-color: #111;
@@ -514,7 +514,8 @@ pre code {
 .video-container-4-3 {
   position: relative;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: 0;
+  padding-bottom: 75%;
   overflow: hidden;
   border-radius: 10px;
   background-color: #111;

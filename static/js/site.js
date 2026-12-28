@@ -36,6 +36,11 @@
       video.removeAttribute('data-poster');
     }
     let changed = false;
+    if (video.dataset.src) {
+      video.src = video.dataset.src;
+      video.removeAttribute('data-src');
+      changed = true;
+    }
     video.querySelectorAll('source[data-src]').forEach((source) => {
       source.src = source.dataset.src;
       source.removeAttribute('data-src');
@@ -50,34 +55,38 @@
 
     if (shouldPlay) {
       hydrate(video);
-      if (s.playingPromise) {
-        s.wantPlay = true;
-        return;
-      }
-      if (!video.paused) {
-        s.wantPlay = true;
-        return;
-      }
       s.wantPlay = true;
-      const gen = ++s.gen;
+      if (s.playingPromise || !video.paused) return;
       const p = video.play();
       if (p && typeof p.then === 'function') {
         s.playingPromise = p;
         p.then(
           () => {
             if (s.playingPromise === p) s.playingPromise = null;
-            if ((s.gen !== gen || !s.wantPlay) && !s.wantPlay && !video.paused) {
+            s.abortRetries = 0;
+            if ((!s.wantPlay || !s.intersecting || document.hidden) && !video.paused) {
               video.pause();
             }
           },
-          () => {
+          (err) => {
             if (s.playingPromise === p) s.playingPromise = null;
+            if (
+              err &&
+              err.name === 'AbortError' &&
+              s.abortRetries < 2 &&
+              s.wantPlay &&
+              s.intersecting &&
+              !document.hidden &&
+              video.paused
+            ) {
+              s.abortRetries += 1;
+              queueMicrotask(() => syncPlayback(video));
+            }
           }
         );
       }
     } else {
       s.wantPlay = false;
-      s.gen += 1;
       if (!video.paused) {
         video.pause();
       }
@@ -89,8 +98,8 @@
       hydrated: false,
       intersecting: false,
       wantPlay: false,
-      gen: 0,
       playingPromise: null,
+      abortRetries: 0,
     });
     video.addEventListener('play', () => {
       const s = state.get(video);
@@ -101,9 +110,14 @@
     });
   });
 
+  document.addEventListener('visibilitychange', () => {
+    visibleVideos.forEach(syncPlayback);
+  });
+
   if (!('IntersectionObserver' in window)) {
     videos.forEach((v) => {
       state.get(v).intersecting = true;
+      visibleVideos.add(v);
       syncPlayback(v);
     });
     return;
@@ -127,6 +141,7 @@
         const s = state.get(video);
         s.intersecting = entry.isIntersecting;
         if (entry.isIntersecting) {
+          s.abortRetries = 0;
           visibleVideos.add(video);
         } else {
           visibleVideos.delete(video);
@@ -140,9 +155,5 @@
   videos.forEach((video) => {
     hydrateObserver.observe(video);
     playObserver.observe(video);
-  });
-
-  document.addEventListener('visibilitychange', () => {
-    visibleVideos.forEach(syncPlayback);
   });
 })();
