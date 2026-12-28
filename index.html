@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
   <meta charset="utf-8">
@@ -8,22 +8,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Residual Off-Policy RL for Finetuning Behavior Cloning Policies</title>
 
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+  <link rel="preload" as="font" type="font/woff2" href="./static/fonts/noto-sans-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="./static/fonts/dm-sans-latin.woff2" crossorigin>
+  <link rel="preload" as="image" href="./static/posters/yt-hero.webp" fetchpriority="high">
 
-  <link rel="stylesheet" href="./static/css/bulma.min.css">
-  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="./static/css/index.css">
+  <link rel="stylesheet" href="./static/css/site.min.css">
   <link rel="icon"
     href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔄</text></svg>">
 
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script defer src="./static/js/fontawesome.all.min.js"></script>
-  <script src="./static/js/bulma-carousel.min.js"></script>
-  <script src="./static/js/bulma-slider.min.js"></script>
-  <script src="./static/js/index.js"></script>
+  <script defer src="./static/js/site.min.js"></script>
 </head>
 
 <body>
@@ -39,18 +32,18 @@
 
             <div class="is-size-5 publication-authors">
               <span class="author-block">
-                <a href="https://ankile.com" target="_blank">Lars Ankile</a><sup>*1,2</sup>,</span>
+                <a href="https://ankile.com" target="_blank" rel="noopener noreferrer">Lars Ankile</a><sup>*1,2</sup>,</span>
               <span class="author-block">
-                <a href="https://zhenyujiang.me/" target="_blank">Zhenyu Jiang</a><sup>1</sup>,</span>
+                <a href="https://zhenyujiang.me/" target="_blank" rel="noopener noreferrer">Zhenyu Jiang</a><sup>1</sup>,</span>
               <span class="author-block">
-                <a href="http://rockyduan.com/" target="_blank">Rocky Duan</a><sup>1</sup>,</span>
+                <a href="http://rockyduan.com/" target="_blank" rel="noopener noreferrer">Rocky Duan</a><sup>1</sup>,</span>
               <span class="author-block">
-                <a href="https://www.gshi.me/" target="_blank">Guanya Shi</a><sup>†1,3</sup>,</span>
+                <a href="https://www.gshi.me/" target="_blank" rel="noopener noreferrer">Guanya Shi</a><sup>†1,3</sup>,</span>
               <span class="author-block">
-                <a href="https://people.eecs.berkeley.edu/~pabbeel/" target="_blank">Pieter
+                <a href="https://people.eecs.berkeley.edu/~pabbeel/" target="_blank" rel="noopener noreferrer">Pieter
                   Abbeel</a><sup>†1,4</sup>,</span>
               <span class="author-block">
-                <a href="https://scholar.google.com/citations?user=DkUUhXEAAAAJ&hl=en" target="_blank">Anusha
+                <a href="https://scholar.google.com/citations?user=DkUUhXEAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Anusha
                   Nagabandi</a><sup>1</sup></span>
             </div>
 
@@ -71,19 +64,19 @@
               <div class="publication-links">
                 <!-- PDF Link. -->
                 <span class="link-block">
-                  <a target="_blank" href="https://arxiv.org/abs/2509.19301"
+                  <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2509.19301"
                     class="external-link button is-normal is-rounded is-dark">
                     <span class="icon">
-                      <i class="fas fa-file-pdf"></i>
+                      <svg width="1em" height="1em" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M181.9 256.1c-5-16-4.9-46.9-2-46.9 8.4 0 7.6 36.9 2 46.9zm-1.7 47.2c-7.7 20.2-17.3 43.3-28.4 62.7 18.3-7 39-17.2 62.9-21.9-12.7-9.6-24.9-23.4-34.5-40.8zM86.1 428.1c0 .8 13.2-5.4 34.9-40.2-6.7 6.3-29.1 24.5-34.9 40.2zM248 160h136v328c0 13.3-10.7 24-24 24H24c-13.3 0-24-10.7-24-24V24C0 10.7 10.7 0 24 0h200v136c0 13.2 10.8 24 24 24zm-8 171.8c-20-12.2-33.3-29-42.7-53.8 4.5-18.5 11.6-46.6 6.2-64.2-4.7-29.4-42.4-26.5-47.8-6.8-5 18.3-.4 44.1 8.1 77-11.6 27.6-28.7 64.6-40.8 85.8-.1 0-.1.1-.2.1-27.1 13.9-73.6 44.5-54.5 68 5.6 6.9 16 10 21.5 10 17.9 0 35.7-18 61.1-61.8 25.8-8.5 54.1-19.1 79-23.2 21.7 11.8 47.1 19.5 64 19.5 29.2 0 31.2-32 19.7-43.4-13.9-13.6-54.3-9.7-73.6-7.2zM377 105L279 7c-4.5-4.5-10.6-7-17-7h-6v128h128v-6.1c0-6.3-2.5-12.4-7-16.9zm-74.1 255.3c4.1-2.7-2.5-11.9-42.8-9 37.1 15.8 42.8 9 42.8 9z"/></svg>
                     </span>
                     <span>Paper</span>
                   </a>
                 </span>
                 &nbsp;&nbsp;&nbsp;&nbsp;
                 <span class="link-block">
-                  <a target="_blank" href="https://github.com/amazon-far/residual-offpolicy-rl" class="external-link button is-normal is-rounded is-dark">
+                  <a target="_blank" rel="noopener noreferrer" href="https://github.com/amazon-far/residual-offpolicy-rl" class="external-link button is-normal is-rounded is-dark">
                     <span class="icon">
-                      <i class="fab fa-github"></i>
+                      <svg width="1em" height="1em" viewBox="0 0 496 512" fill="currentColor" aria-hidden="true"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8z"/></svg>
                     </span>
                     <span>Code</span>
                   </a>
@@ -104,9 +97,13 @@
     <div class="container is-max-desktop">
       <div class="hero-body">
         <div class="publication-video">
-          <iframe src="https://www.youtube-nocookie.com/embed/Seg4yKSdBM8?autoplay=1&mute=1&loop=1" frameborder="0"
-            allow="autoplay; encrypted-media" allowfullscreen>
-          </iframe>
+          <button type="button" class="yt-facade" data-yt-id="Seg4yKSdBM8"
+            data-yt-title="ResFiT: Residual Off-Policy RL for Finetuning Behavior Cloning Policies"
+            aria-label="Play video: ResFiT overview">
+            <img src="./static/posters/yt-hero.webp" alt="ResFiT overview video thumbnail" width="1280" height="720"
+              fetchpriority="high">
+            <svg class="yt-facade-play" viewBox="0 0 68 48" aria-hidden="true"><path class="yt-play-bg" d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55C3.97 2.33 2.27 4.81 1.48 7.74.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z"/><path fill="#fff" d="M45 24 27 14v20"/></svg>
+          </button>
         </div>
         <br>
         <h2 class="subtitle has-text-centered">
@@ -178,7 +175,7 @@
       </div>
 
       <div class="content has-text-centered is-full-width">
-        <img src="static/figures/pipeline.svg" alt="Pipeline diagram" style="width: 100%;">
+        <img src="static/figures/pipeline.svg" alt="Pipeline diagram" width="929" height="296" loading="lazy" decoding="async" style="width: 100%;">
       </div>
 
 
@@ -200,7 +197,7 @@
       </div>
 
       <div class="content has-text-centered is-full-width">
-        <img src="static/figures/task_overview.png" alt="Task overview" style="width: 100%;">
+        <picture><source srcset="static/figures/task_overview.webp" type="image/webp"><img src="static/figures/task_overview.png" alt="Task overview" width="2200" height="500" loading="lazy" decoding="async" style="width: 100%;"></picture>
       </div>
 
       <br><br><br>
@@ -217,10 +214,10 @@
           We compare our method to several strong baselines and ablations. First, we examine how off-policy residual RL
           on top of an action-chunked base policy compares to directly performing off-policy RL to learn a single-action
           policy from the same demonstrations. For this comparison, we use an optimized version of RLPD <a
-            href="https://arxiv.org/abs/2302.02948" target="_blank">[1]</a>
+            href="https://arxiv.org/abs/2302.02948" target="_blank" rel="noopener noreferrer">[1]</a>
           (state-of-the-art off-policy RL) called "Tuned RLPD" that incorporates the same design decisions as our method
           but without the base policy. We also compare against IBRL <a href="https://arxiv.org/abs/2311.02198"
-            target="_blank">[2]</a>, which uses a pre-trained BC policy to propose
+            target="_blank" rel="noopener noreferrer">[2]</a>, which uses a pre-trained BC policy to propose
           actions and bootstrap target values during RL training. Additionally, we include "Filtered BC," an online BC
           fine-tuning baseline that starts with the same base policy but iteratively adds successful rollouts back into
           the dataset for continued behavioral cloning rather than using residual RL. Finally, we ablate key design
@@ -228,7 +225,7 @@
         </p>
       </div>
 
-      <img src="static/figures/success_rate_combined.svg" alt="Success rate comparison" style="width: 100%;">
+      <img src="static/figures/success_rate_combined.svg" alt="Success rate comparison" width="1334" height="308" loading="lazy" decoding="async" style="width: 100%;">
       <p class="has-text-grey-light" style="font-size: 0.9em; margin-top: 10px; text-align: center;">
         Performance comparison across simulation tasks showing ResFiT's improvements over baseline methods including
         Tuned RLPD, IBRL, and Filtered BC.
@@ -249,7 +246,7 @@
               <p>
                 On the simulated <strong>BoxClean</strong> task, we compare our off-policy residual RL approach to
                 performing residual RL with the on-policy PPO algorithm, as done in the ResiP algorithm <a
-                  href="https://arxiv.org/pdf/2407.16677" target="_blank">[3]</a>.
+                  href="https://arxiv.org/pdf/2407.16677" target="_blank" rel="noopener noreferrer">[3]</a>.
               </p>
               <p>
                 Our approach converges at 200k steps versus 40M steps, demonstrating a <strong>200× boost in sample
@@ -261,9 +258,9 @@
         </div>
         <div class="column is-half">
           <div class="content has-text-centered"
-            style="display: flex; align-items: center; justify-content: center; height: 100%;">
+            style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
             <img src="static/figures/td3_vs_ppo_boxclean.svg" alt="Off-policy vs On-policy comparison on BoxClean task"
-              style="width: 100%; max-width: 100%;">
+              width="245" height="244" loading="lazy" decoding="async" style="width: 100%; max-width: 100%;">
             <p class="has-text-grey-light" style="font-size: 0.9em; margin-top: 10px; text-align: center;">
               Off-policy TD3 converges in 200k steps vs. on-policy PPO requiring 40M steps—a 200× improvement in sample
               efficiency.
@@ -288,9 +285,13 @@
 
       <div class="content has-text-centered">
         <div class="publication-video">
-          <iframe src="https://www.youtube-nocookie.com/embed/t0yxkcVIH-o?autoplay=1&mute=1&loop=1" frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen></iframe>
+          <button type="button" class="yt-facade" data-yt-id="t0yxkcVIH-o"
+            data-yt-title="Real-World RL Fine-Tuning using ResFiT"
+            aria-label="Play video: Real-World RL Fine-Tuning using ResFiT">
+            <img src="./static/posters/yt-realworld.webp" alt="Real-world RL fine-tuning video thumbnail" width="640"
+              height="360" loading="lazy" decoding="async">
+            <svg class="yt-facade-play" viewBox="0 0 68 48" aria-hidden="true"><path class="yt-play-bg" d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55C3.97 2.33 2.27 4.81 1.48 7.74.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z"/><path fill="#fff" d="M45 24 27 14v20"/></svg>
+          </button>
         </div>
       </div>
 
@@ -323,8 +324,11 @@
       </div>
 
       <div class="content has-text-centered">
-        <img src="static/figures/real_world_result.png" alt="Real-world task success rates comparison"
-          style="max-width: 100%; height: auto;">
+        <picture>
+          <source srcset="static/figures/real_world_result.webp" type="image/webp">
+          <img src="static/figures/real_world_result.png" alt="Real-world task success rates comparison" width="2200"
+            height="634" loading="lazy" decoding="async" style="max-width: 100%; height: auto;">
+        </picture>
         <p class="has-text-grey-light" style="font-size: 0.9em; margin-top: 10px;">
           Success rates on real-world tasks comparing BC with ACT baseline vs. ResFiT residual policy.
         </p>
@@ -351,8 +355,8 @@
           <div class="column is-6">
             <h4 class="title is-5">Base Policy</h4>
             <div class="video-container-4-3">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/package_handover/res-success-base-fail-0-base.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/package_handover-res-success-base-fail-0-base.webp" width="720" height="406">
+                <source data-src="static/videos/package_handover/res-success-base-fail-0-base.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -360,8 +364,8 @@
           <div class="column is-6">
             <h4 class="title is-5">Residual Policy</h4>
             <div class="video-container-4-3">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/package_handover/res-success-base-fail-0-res.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/package_handover-res-success-base-fail-0-res.webp" width="720" height="406">
+                <source data-src="static/videos/package_handover/res-success-base-fail-0-res.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -370,16 +374,16 @@
           <!-- Row 2 -->
           <div class="column is-6">
             <div class="video-container-4-3">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/package_handover/res-success-base-fail-1-base.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/package_handover-res-success-base-fail-1-base.webp" width="720" height="406">
+                <source data-src="static/videos/package_handover/res-success-base-fail-1-base.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
           </div>
           <div class="column is-6">
             <div class="video-container-4-3">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/package_handover/res-success-base-fail-1-res.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/package_handover-res-success-base-fail-1-res.webp" width="720" height="406">
+                <source data-src="static/videos/package_handover/res-success-base-fail-1-res.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -388,16 +392,16 @@
           <!-- Row 3 -->
           <div class="column is-6">
             <div class="video-container-4-3">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/package_handover/res-success-base-fail-2-base.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/package_handover-res-success-base-fail-2-base.webp" width="720" height="406">
+                <source data-src="static/videos/package_handover/res-success-base-fail-2-base.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
           </div>
           <div class="column is-6">
             <div class="video-container-4-3">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/package_handover/res-success-base-fail-2-res.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/package_handover-res-success-base-fail-2-res.webp" width="720" height="406">
+                <source data-src="static/videos/package_handover/res-success-base-fail-2-res.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -406,16 +410,16 @@
           <!-- Row 4 -->
           <div class="column is-6">
             <div class="video-container-4-3">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/package_handover/res-success-base-fail-3-base.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/package_handover-res-success-base-fail-3-base.webp" width="720" height="406">
+                <source data-src="static/videos/package_handover/res-success-base-fail-3-base.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
           </div>
           <div class="column is-6">
             <div class="video-container-4-3">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/package_handover/res-success-base-fail-3-res.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/package_handover-res-success-base-fail-3-res.webp" width="720" height="406">
+                <source data-src="static/videos/package_handover/res-success-base-fail-3-res.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -424,16 +428,16 @@
           <!-- Row 5 -->
           <div class="column is-6">
             <div class="video-container-4-3">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/package_handover/res-success-base-fail-4-base.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/package_handover-res-success-base-fail-4-base.webp" width="720" height="406">
+                <source data-src="static/videos/package_handover/res-success-base-fail-4-base.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
           </div>
           <div class="column is-6">
             <div class="video-container-4-3">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/package_handover/res-success-base-fail-4-res.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/package_handover-res-success-base-fail-4-res.webp" width="720" height="406">
+                <source data-src="static/videos/package_handover/res-success-base-fail-4-res.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -462,8 +466,8 @@
           <div class="column is-6">
             <h4 class="title is-5">Base Policy</h4>
             <div class="video-container-4-3 shift-right">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-0-base.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/woolly_ball-woollyball-bc-fail-rl-success-0-base.webp" width="720" height="406">
+                <source data-src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-0-base.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -471,8 +475,8 @@
           <div class="column is-6">
             <h4 class="title is-5">Residual Policy</h4>
             <div class="video-container-4-3 shift-right">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-0-rl.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/woolly_ball-woollyball-bc-fail-rl-success-0-rl.webp" width="720" height="406">
+                <source data-src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-0-rl.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -481,16 +485,16 @@
           <!-- Row 2 -->
           <div class="column is-6">
             <div class="video-container-4-3 shift-right">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-1-base.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/woolly_ball-woollyball-bc-fail-rl-success-1-base.webp" width="720" height="406">
+                <source data-src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-1-base.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
           </div>
           <div class="column is-6">
             <div class="video-container-4-3 shift-right">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-1-rl.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/woolly_ball-woollyball-bc-fail-rl-success-1-rl.webp" width="720" height="406">
+                <source data-src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-1-rl.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -499,16 +503,16 @@
           <!-- Row 3 -->
           <div class="column is-6">
             <div class="video-container-4-3 shift-right">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-2-base.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/woolly_ball-woollyball-bc-fail-rl-success-2-base.webp" width="720" height="406">
+                <source data-src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-2-base.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
           </div>
           <div class="column is-6">
             <div class="video-container-4-3 shift-right">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-2-rl.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/woolly_ball-woollyball-bc-fail-rl-success-2-rl.webp" width="720" height="406">
+                <source data-src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-2-rl.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -517,16 +521,16 @@
           <!-- Row 4 -->
           <div class="column is-6">
             <div class="video-container-4-3 shift-right">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-3-base.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/woolly_ball-woollyball-bc-fail-rl-success-3-base.webp" width="720" height="406">
+                <source data-src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-3-base.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
           </div>
           <div class="column is-6">
             <div class="video-container-4-3 shift-right">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-3-rl.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/woolly_ball-woollyball-bc-fail-rl-success-3-rl.webp" width="720" height="406">
+                <source data-src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-3-rl.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -535,16 +539,16 @@
           <!-- Row 5 -->
           <div class="column is-6">
             <div class="video-container-4-3 shift-right">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-4-base.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/woolly_ball-woollyball-bc-fail-rl-success-4-base.webp" width="720" height="406">
+                <source data-src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-4-base.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
           </div>
           <div class="column is-6">
             <div class="video-container-4-3 shift-right">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-4-rl.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/woolly_ball-woollyball-bc-fail-rl-success-4-rl.webp" width="720" height="406">
+                <source data-src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-4-rl.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -553,16 +557,16 @@
           <!-- Row 6 -->
           <div class="column is-6">
             <div class="video-container-4-3 shift-right">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-5-base.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/woolly_ball-woollyball-bc-fail-rl-success-5-base.webp" width="720" height="406">
+                <source data-src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-5-base.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
           </div>
           <div class="column is-6">
             <div class="video-container-4-3 shift-right">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-5-rl.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/woolly_ball-woollyball-bc-fail-rl-success-5-rl.webp" width="720" height="406">
+                <source data-src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-5-rl.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -571,16 +575,16 @@
           <!-- Row 7 -->
           <div class="column is-6">
             <div class="video-container-4-3 shift-right">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-6-base.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/woolly_ball-woollyball-bc-fail-rl-success-6-base.webp" width="720" height="406">
+                <source data-src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-6-base.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
           </div>
           <div class="column is-6">
             <div class="video-container-4-3 shift-right">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-6-rl.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/woolly_ball-woollyball-bc-fail-rl-success-6-rl.webp" width="720" height="406">
+                <source data-src="static/videos/woolly_ball/woollyball-bc-fail-rl-success-6-rl.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -602,8 +606,8 @@
       </div>
 
       <div class="content has-text-centered">
-        <img src="static/figures/success_rate_combined_utd_ablations.svg" alt="UTD ratio ablation study"
-          style="width: 100%; margin-bottom: 10px;">
+        <img src="static/figures/success_rate_combined_utd_ablations.svg" alt="UTD ratio ablation study" width="497"
+          height="254" loading="lazy" decoding="async" style="width: 100%; margin-bottom: 10px;">
         <p class="has-text-grey-light" style="font-size: 0.9em; margin-top: 10px;">
           UTD ratio ablation showing optimal performance at UTD=4, with diminishing returns at higher values.
         </p>
@@ -627,7 +631,7 @@
 
       <div class="content has-text-centered">
         <img src="static/figures/success_rate_combined_nstep_ablations.svg" alt="N-step returns ablation study"
-          style="width: 100%; margin-bottom: 10px;">
+          width="497" height="254" loading="lazy" decoding="async" style="width: 100%; margin-bottom: 10px;">
         <p class="has-text-grey-light" style="font-size: 0.9em; margin-top: 10px;">
           N-step returns ablation demonstrating the importance of multi-step returns for sparse reward tasks, with
           optimal performance around n=5.
@@ -669,8 +673,8 @@
           <div class="column is-4">
             <h4 class="title is-5">BC Policy</h4>
             <div class="video-container-square">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/simulation/coffee-bc_540p.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/simulation-coffee-bc_540p.webp" width="720" height="540">
+                <source data-src="static/videos/simulation/coffee-bc_540p.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -679,8 +683,8 @@
           <div class="column is-4">
             <h4 class="title is-5">Tuned RLPD</h4>
             <div class="video-container-square">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/simulation/coffee-rlpd_540p.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/simulation-coffee-rlpd_540p.webp" width="720" height="540">
+                <source data-src="static/videos/simulation/coffee-rlpd_540p.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -689,8 +693,8 @@
           <div class="column is-4">
             <h4 class="title is-5">ResFiT</h4>
             <div class="video-container-square">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/simulation/coffee-res_540p.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/simulation-coffee-res_540p.webp" width="720" height="540">
+                <source data-src="static/videos/simulation/coffee-res_540p.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -700,8 +704,8 @@
           <!-- Row 2 -->
           <div class="column is-4">
             <div class="video-container-square">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/simulation/box-bc_540p.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/simulation-box-bc_540p.webp" width="720" height="540">
+                <source data-src="static/videos/simulation/box-bc_540p.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -709,8 +713,8 @@
           </div>
           <div class="column is-4">
             <div class="video-container-square">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/simulation/box-rlpd_540p.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/simulation-box-rlpd_540p.webp" width="720" height="540">
+                <source data-src="static/videos/simulation/box-rlpd_540p.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -718,8 +722,8 @@
           </div>
           <div class="column is-4">
             <div class="video-container-square">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/simulation/box-res_540p.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/simulation-box-res_540p.webp" width="720" height="540">
+                <source data-src="static/videos/simulation/box-res_540p.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -729,8 +733,8 @@
           <!-- Row 3 -->
           <div class="column is-4">
             <div class="video-container-square">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/simulation/cansort-bc_540p.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/simulation-cansort-bc_540p.webp" width="720" height="540">
+                <source data-src="static/videos/simulation/cansort-bc_540p.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -738,8 +742,8 @@
           </div>
           <div class="column is-4">
             <div class="video-container-square">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/simulation/cansort-rlpd_540p.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/simulation-cansort-rlpd_540p.webp" width="720" height="540">
+                <source data-src="static/videos/simulation/cansort-rlpd_540p.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -747,8 +751,8 @@
           </div>
           <div class="column is-4">
             <div class="video-container-square">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/simulation/cansort-res_540p.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/simulation-cansort-res_540p.webp" width="720" height="540">
+                <source data-src="static/videos/simulation/cansort-res_540p.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -758,8 +762,8 @@
           <!-- Row 4 -->
           <div class="column is-4">
             <div class="video-container-square">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/simulation/square-bc_540p.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/simulation-square-bc_540p.webp" width="720" height="540">
+                <source data-src="static/videos/simulation/square-bc_540p.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -767,8 +771,8 @@
           </div>
           <div class="column is-4">
             <div class="video-container-square">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/simulation/square-rlpd_540p.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/simulation-square-rlpd_540p.webp" width="720" height="540">
+                <source data-src="static/videos/simulation/square-rlpd_540p.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -776,8 +780,8 @@
           </div>
           <div class="column is-4">
             <div class="video-container-square">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/simulation/square-res_540p.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/simulation-square-res_540p.webp" width="720" height="540">
+                <source data-src="static/videos/simulation/square-res_540p.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -787,8 +791,8 @@
           <!-- Row 5 -->
           <div class="column is-4">
             <div class="video-container-square">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/simulation/can-bc_540p.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/simulation-can-bc_540p.webp" width="720" height="540">
+                <source data-src="static/videos/simulation/can-bc_540p.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -796,8 +800,8 @@
           </div>
           <div class="column is-4">
             <div class="video-container-square">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/simulation/can-rlpd_540p.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/simulation-can-rlpd_540p.webp" width="720" height="540">
+                <source data-src="static/videos/simulation/can-rlpd_540p.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -805,8 +809,8 @@
           </div>
           <div class="column is-4">
             <div class="video-container-square">
-              <video autoplay loop muted loading="lazy" preload="none">
-                <source src="static/videos/simulation/can-res_540p.mp4" type="video/mp4">
+              <video muted loop playsinline preload="none" data-lazy-video data-poster="static/posters/simulation-can-res_540p.webp" width="720" height="540">
+                <source data-src="static/videos/simulation/can-res_540p.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -844,21 +848,21 @@
 
             <h3>Policy Learning and Fine-tuning</h3>
             <ul>
-              <li><a target="_blank" href="https://arxiv.org/abs/2412.06685">Policy-Agnostic Reinforcement Learning</a>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2412.06685">Policy-Agnostic Reinforcement Learning</a>
                 introduces a universal method for fine-tuning various policy classes, including diffusion and
                 transformer-based policies, by decoupling policy improvement from specific policy architectures to
                 enhance sample efficiency in both offline and online RL settings.</li>
-              <li><a target="_blank" href="https://arxiv.org/abs/2007.04976">Policy Decorator</a> presents a modular
+              <li><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2007.04976">Policy Decorator</a> presents a modular
                 approach that allows a single policy to generalize across diverse agent morphologies, enabling control
                 over various agents with different skeletal structures through shared modular policies.</li>
-              <li><a target="_blank" href="https://arxiv.org/abs/2412.06685">EXPO: Expressive Policy Fine-tuning</a>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2412.06685">EXPO: Expressive Policy Fine-tuning</a>
                 focuses on refining pre-trained policies by leveraging expressive models to adapt and improve
                 performance in new tasks or environments through efficient policy adaptation.</li>
-              <li><a target="_blank" href="https://arxiv.org/abs/2507.07969">Q-chunking</a> presents a simple yet
+              <li><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2507.07969">Q-chunking</a> presents a simple yet
                 effective recipe for improving reinforcement learning algorithms for long-horizon, sparse-reward tasks
                 by applying action chunking to temporal difference-based RL methods, enabling agents to leverage
                 temporally consistent behaviors from offline data for more effective online exploration.</li>
-              <li><a target="_blank" href="https://arxiv.org/abs/2506.04168">Horizon Reduction Makes RL Scalable</a>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2506.04168">Horizon Reduction Makes RL Scalable</a>
                 studies the scalability of offline reinforcement learning algorithms and introduces SHARSA, a minimal
                 yet scalable method that effectively reduces the horizon to unlock the scalability of offline RL on
                 challenging tasks.</li>
@@ -869,26 +873,26 @@
               Recent work has explored combining diffusion models with reinforcement learning:
             </p>
             <ul>
-              <li><a target="_blank" href="https://arxiv.org/abs/2409.00588">DPPO</a> introduces Diffusion Policy Policy
+              <li><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2409.00588">DPPO</a> introduces Diffusion Policy Policy
                 Optimization, an algorithmic framework for fine-tuning diffusion-based policies using policy gradient
                 methods.</li>
-              <li><a target="_blank" href="https://arxiv.org/abs/2507.21053">FPO</a> presents Flow Policy Optimization,
+              <li><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2507.21053">FPO</a> presents Flow Policy Optimization,
                 a policy gradient algorithm that brings flow matching into the policy gradient framework for training
                 flow-based generative policies from scratch.</li>
-              <li><a target="_blank" href="http://rl-diffusion.github.io/">Black et al.</a> and <a
+              <li><a target="_blank" rel="noopener noreferrer" href="http://rl-diffusion.github.io/">Black et al.</a> and <a
                   href="https://arxiv.org/abs/2305.16381">Fan et al.</a> studied how to cast diffusion de-noising as a
                 Markov Decision Process, enabling preference-aligned image generation with policy gradient RL.</li>
-              <li><a target="_blank" href="https://arxiv.org/abs/2304.10573">IDQL</a> uses a Q-function to select the
+              <li><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2304.10573">IDQL</a> uses a Q-function to select the
                 best among
                 multiple diffusion model outputs.</li>
-              <li><a target="_blank" href="https://arxiv.org/abs/2206.00695">Goo et al.</a> explored advantage weighted
+              <li><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2206.00695">Goo et al.</a> explored advantage weighted
                 regression for
                 diffusion models.</li>
-              <li><a target="_blank" href="https://anuragajay.github.io/decision-diffuser/">Decision
+              <li><a target="_blank" rel="noopener noreferrer" href="https://anuragajay.github.io/decision-diffuser/">Decision
                   Diffuser</a> and related works
                 change the
                 objective into a supervised learning problem with return conditioning.</li>
-              <li><a target="_blank" href="https://arxiv.org/abs/2208.06193">Wang et al.</a> explored augmenting the
+              <li><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2208.06193">Wang et al.</a> explored augmenting the
                 de-noising training
                 objective with a Q-function maximization objective.</li>
             </ul>
@@ -898,19 +902,19 @@
               Learning corrective residual components has seen widespread success in robotics:
             </p>
             <ul>
-              <li><a target="_blank" href="https://arxiv.org/abs/2407.16677">ResiP</a> enhances behavior
+              <li><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2407.16677">ResiP</a> enhances behavior
                 cloning policies by training residual policies with reinforcement learning for high-precision assembly
                 tasks.</li>
-              <li>Works like <a target="_blank" href="https://k-r-allen.github.io/residual-policy-learning/">Silver et
-                  al.</a>, <a target="_blank" href="https://arxiv.org/abs/2112.06749">Davchev et al.</a>, and others
+              <li>Works like <a target="_blank" rel="noopener noreferrer" href="https://k-r-allen.github.io/residual-policy-learning/">Silver et
+                  al.</a>, <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2112.06749">Davchev et al.</a>, and others
                 have explored learning residual policies that correct for errors made by a nominal behavior policy.</li>
-              <li><a target="_blank" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8593995">Ajay et al.</a>
-                and <a target="_blank" href="https://journals.sagepub.com/doi/full/10.1177/0278364920954896">Kloss et
+              <li><a target="_blank" rel="noopener noreferrer" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8593995">Ajay et al.</a>
+                and <a target="_blank" rel="noopener noreferrer" href="https://journals.sagepub.com/doi/full/10.1177/0278364920954896">Kloss et
                   al.</a> combined learned components to correct for inaccuracies in analytical models for physical
                 dynamics.</li>
-              <li><a target="_blank" href="https://industrial-insertion-rl.github.io/">Schoettler et al.</a> applied
+              <li><a target="_blank" rel="noopener noreferrer" href="https://industrial-insertion-rl.github.io/">Schoettler et al.</a> applied
                 residual policies to insertion tasks.</li>
-              <li><a target="_blank" href="https://transic-robot.github.io/"></a>TRANSIC by Jiang et al.</a> applied
+              <li><a target="_blank" rel="noopener noreferrer" href="https://transic-robot.github.io/">TRANSIC by Jiang et al.</a> applied
                 residual policy learning to the FurnitureBench task suite, using the residual component to model online
                 human-provided corrections.</li>
             </ul>
@@ -921,14 +925,14 @@
               focusing on the properties of noise injection and corrective actions:
             </p>
             <ul>
-              <li><a target="_blank" href="https://arxiv.org/abs/2307.14619">Provable Guarantees for Generative Behavior
+              <li><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2307.14619">Provable Guarantees for Generative Behavior
                   Cloning</a>
                 proposes a framework for generative behavior cloning, ensuring continuity through data augmentation and
                 noise injection.</li>
-              <li><a target="_blank" href="https://arxiv.org/abs/2310.12972">CCIL</a> generates corrective data using
+              <li><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2310.12972">CCIL</a> generates corrective data using
                 local continuity
                 in environment dynamics.</li>
-              <li><a target="_blank" href="https://arxiv.org/abs/2205.14812">TaSIL</a> penalizes deviations in
+              <li><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2205.14812">TaSIL</a> penalizes deviations in
                 higher-order Taylor
                 series terms between learned and expert policies.</li>
             </ul>
@@ -960,11 +964,6 @@
   </section>
 
 
-
-  </div>
-  </section>
-
-
   <section class="section" id="BibTeX">
     <div class="container is-max-desktop content">
       <h2 class="title">BibTeX</h2>
@@ -985,8 +984,8 @@
   <footer class="footer">
     <div class="container">
       <div class="content has-text-centered">
-        <a class="icon-link" href="https://github.com/ankile" class="external-link" disabled>
-          <i class="fab fa-github"></i>
+        <a class="icon-link external-link" href="https://github.com/ankile" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg width="1em" height="1em" viewBox="0 0 496 512" fill="currentColor" aria-hidden="true"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8z"/></svg>
         </a>
       </div>
       <div class="columns is-centered">
@@ -994,9 +993,9 @@
           <div class="content">
             <p>
               This website template is adapted from <a
-                href="https://github.com/residual-assembly/residual-assembly.github.io" target="_blank">Residual
+                href="https://github.com/residual-assembly/residual-assembly.github.io" target="_blank" rel="noopener noreferrer">Residual
                 Assembly</a>, which was
-              adapted from <a href="https://github.com/nerfies/nerfies.github.io" target="_blank">Nerfies</a>.
+              adapted from <a href="https://github.com/nerfies/nerfies.github.io" target="_blank" rel="noopener noreferrer">Nerfies</a>.
             </p>
           </div>
         </div>
