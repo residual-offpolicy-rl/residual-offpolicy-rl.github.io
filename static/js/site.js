@@ -66,6 +66,8 @@
             s.abortRetries = 0;
             if ((!s.wantPlay || !s.intersecting || document.hidden) && !video.paused) {
               video.pause();
+            } else if (s.wantPlay && s.intersecting && !document.hidden && video.paused) {
+              Promise.resolve().then(() => syncPlayback(video));
             }
           },
           (err) => {
@@ -80,7 +82,7 @@
               video.paused
             ) {
               s.abortRetries += 1;
-              queueMicrotask(() => syncPlayback(video));
+              Promise.resolve().then(() => syncPlayback(video));
             }
           }
         );
