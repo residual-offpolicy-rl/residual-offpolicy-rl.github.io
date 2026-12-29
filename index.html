@@ -7,6 +7,7 @@
   <title>Residual Off-Policy RL for Finetuning Behavior Cloning Policies (ResFiT)</title>
   <meta name="description" content="ResFiT: residual off-policy RL for finetuning behavior cloning policies on a 29-DoF humanoid with dexterous hands using sparse rewards (arXiv:2509.19301).">
   <meta name="keywords" content="ResFiT, Residual Reinforcement Learning, Off-Policy RL, Behavior Cloning, Robot Learning, Humanoid Robot, Dexterous Hands, Real-World RL">
+  <meta name="google-site-verification" content="PpgzkNXUU0pLLRlvsOHv8KyC_9Xc3evsmnatA5sBfYQ">
   <link rel="canonical" href="https://residual-offpolicy-rl.github.io/">
 
   <!-- Open Graph -->
@@ -35,7 +36,11 @@
   <meta name="citation_author" content="Shi, Guanya">
   <meta name="citation_author" content="Abbeel, Pieter">
   <meta name="citation_author" content="Nagabandi, Anusha">
-  <meta name="citation_publication_date" content="2025/09/23">
+  <meta name="citation_publication_date" content="2026/06/01">
+  <meta name="citation_conference_title" content="2026 IEEE International Conference on Robotics and Automation (ICRA)">
+  <meta name="citation_firstpage" content="5789">
+  <meta name="citation_lastpage" content="5796">
+  <meta name="citation_doi" content="10.1109/ICRA57385.2026.11695959">
   <meta name="citation_arxiv_id" content="2509.19301">
 
   <link rel="preload" as="font" type="font/woff2" href="./static/fonts/noto-sans-latin.woff2" crossorigin>
@@ -60,7 +65,7 @@
         "name": "Residual Off-Policy RL for Finetuning Behavior Cloning Policies",
         "alternateName": "ResFiT",
         "description": "ResFiT combines black-box behavior cloning base policies with lightweight per-step residual corrections learned via off-policy RL from sparse binary rewards, achieving 200x higher sample efficiency than on-policy residual RL and enabling real-world RL on a 29-DoF humanoid robot with dexterous hands.",
-        "datePublished": "2025-09-23",
+        "datePublished": "2026-06-01",
         "url": "https://residual-offpolicy-rl.github.io/",
         "mainEntityOfPage": "https://residual-offpolicy-rl.github.io/",
         "image": "https://residual-offpolicy-rl.github.io/static/images/og-image.png",
@@ -68,8 +73,13 @@
         "sameAs": [
           "https://arxiv.org/abs/2509.19301",
           "https://doi.org/10.48550/arXiv.2509.19301",
+          "https://doi.org/10.1109/ICRA57385.2026.11695959",
           "https://huggingface.co/papers/2509.19301"
         ],
+        "isPartOf": {
+          "@type": "PublicationEvent",
+          "name": "2026 IEEE International Conference on Robotics and Automation (ICRA)"
+        },
         "isAccessibleForFree": true,
         "codeRepository": "https://github.com/amazon-far/residual-offpolicy-rl",
         "keywords": [
@@ -1009,6 +1019,9 @@
     <div class="container is-max-desktop">
       <h2 class="title is-3">Related Work from Our Group</h2>
       <div class="content has-text-justified">
+        <p>
+          ResFiT (ICRA 2026) applies off-policy <strong>residual reinforcement learning</strong> to finetune frozen behavior cloning policies trained from human teleoperation demonstrations (such as ACT and Diffusion Policy), enabling sample-efficient real-world RL on high-DoF dexterous manipulation. It sits alongside three companion papers from our group:
+        </p>
         <ul>
           <li>
             <strong><a href="https://residual-assembly.github.io/" target="_blank" rel="noopener noreferrer">ResiP</a></strong>
@@ -1034,14 +1047,15 @@
   <section class="section" id="BibTeX">
     <div class="container is-max-desktop content">
       <h2 class="title">BibTeX</h2>
-      <pre><code>@misc{ankile2025residualoffpolicyrlfinetuning,
-        title={Residual Off-Policy RL for Finetuning Behavior Cloning Policies}, 
-        author={Lars Ankile and Zhenyu Jiang and Rocky Duan and Guanya Shi and Pieter Abbeel and Anusha Nagabandi},
-        year={2025},
-        eprint={2509.19301},
-        archivePrefix={arXiv},
-        primaryClass={cs.RO},
-        url={https://arxiv.org/abs/2509.19301}, 
+      <pre><code>@inproceedings{ankile2026residualoffpolicy,
+        title={Residual Off-Policy RL for Finetuning Behavior Cloning Policies},
+        author={Ankile, Lars and Jiang, Zhenyu and Duan, Rocky and Shi, Guanya and Abbeel, Pieter and Nagabandi, Anusha},
+        booktitle={2026 IEEE International Conference on Robotics and Automation (ICRA)},
+        pages={5789--5796},
+        year={2026},
+        organization={IEEE},
+        doi={10.1109/ICRA57385.2026.11695959},
+        url={https://arxiv.org/abs/2509.19301}
   }
       </code></pre>
     </div>
